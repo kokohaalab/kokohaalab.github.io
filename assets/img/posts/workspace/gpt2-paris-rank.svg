@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="320.0" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">GPT-2 속에서 "Paris"의 순위 (층별)</text>
+<line x1="70" x2="610" y1="40.0" y2="40.0" stroke="#e5e5e5"/><text x="62" y="44.0" text-anchor="end" fill="#666">1등</text>
+<line x1="70" x2="610" y1="100.30660878692377" y2="100.30660878692377" stroke="#e5e5e5"/><text x="62" y="104.30660878692377" text-anchor="end" fill="#666">10등</text>
+<line x1="70" x2="610" y1="160.61321757384755" y2="160.61321757384755" stroke="#e5e5e5"/><text x="62" y="164.61321757384755" text-anchor="end" fill="#666">100등</text>
+<line x1="70" x2="610" y1="220.9198263607713" y2="220.9198263607713" stroke="#e5e5e5"/><text x="62" y="224.9198263607713" text-anchor="end" fill="#666">1,000등</text>
+<line x1="70" x2="610" y1="281.2264351476951" y2="281.2264351476951" stroke="#e5e5e5"/><text x="62" y="285.2264351476951" text-anchor="end" fill="#666">10,000등</text>
+<text x="70.0" y="330" text-anchor="middle" fill="#666">0층</text>
+<text x="160.0" y="330" text-anchor="middle" fill="#666">2층</text>
+<text x="250.0" y="330" text-anchor="middle" fill="#666">4층</text>
+<text x="340.0" y="330" text-anchor="middle" fill="#666">6층</text>
+<text x="430.0" y="330" text-anchor="middle" fill="#666">8층</text>
+<text x="520.0" y="330" text-anchor="middle" fill="#666">10층</text>
+<text x="610.0" y="330" text-anchor="middle" fill="#666">12층</text>
+<polyline points="70.0,302.9805918216193 295.0,199.94798249343742 430.0,159.54405576049027 475.0,107.1781459583628 520.0,58.154098181637075 565.0,40.0" fill="none" stroke="#2a6fdb" stroke-width="2.5"/>
+<circle cx="70.0" cy="302.9805918216193" r="4.5" fill="#2a6fdb"/><text x="77.0" y="294.9805918216193" fill="#2a6fdb">22,947등</text>
+<circle cx="295.0" cy="199.94798249343742" r="4.5" fill="#2a6fdb"/><text x="302.0" y="191.94798249343742" fill="#2a6fdb">449등</text>
+<circle cx="430.0" cy="159.54405576049027" r="4.5" fill="#2a6fdb"/><text x="437.0" y="151.54405576049027" fill="#2a6fdb">96등</text>
+<circle cx="475.0" cy="107.1781459583628" r="4.5" fill="#2a6fdb"/><text x="482.0" y="99.1781459583628" fill="#2a6fdb">13등</text>
+<circle cx="520.0" cy="58.154098181637075" r="4.5" fill="#2a6fdb"/><text x="527.0" y="50.154098181637075" fill="#2a6fdb">2등</text>
+<circle cx="565.0" cy="40.0" r="4.5" fill="#2a6fdb"/><text x="572.0" y="32.0" fill="#2a6fdb">1등</text>
+<text x="320.0" y="352" text-anchor="middle" fill="#888" font-size="12">아래로 갈수록 1등에 가까움 (세로축은 로그 눈금)</text></svg>
