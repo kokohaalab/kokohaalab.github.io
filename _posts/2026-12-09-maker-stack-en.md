@@ -117,9 +117,9 @@ So I decided to test it against real cases.
 
 - Maker: in 1940, the McDonald brothers opened an ordinary drive-in restaurant in San Bernardino, California.
 - Architect: in 1948, the brothers briefly closed the restaurant and built the "Speedee Service System." They cut the menu, removed waiters and carhops, and turned the kitchen into something like an assembly line. The basic format of the modern fast-food restaurant came from here.
-- Builder, Ecosystem Builder: Ray Kroc, a milkshake-mixer salesman, visited the brothers in 1954, became their franchising agent, and opened his own first restaurant in 1955. After that came a franchise network in which owners expanded McDonald's with their own money and time.
+- Builder, Ecosystem Builder: Ray Kroc, a milkshake-mixer salesman, visited the brothers in 1954, became their franchising agent, and opened his own first restaurant in 1955. So the man who took McDonald's to the world wasn't the one who made the burgers. He was the guy who came to sell them mixers and ended up buying the place. After that came a franchise network in which owners expanded McDonald's with their own money and time.
 - Icon: the Golden Arches, originally an architectural feature of the restaurant buildings, are now a symbol recognized without a single letter.
-- Transcendent: this surprised me most. In his 1993 book The McDonaldization of Society, sociologist George Ritzer used "McDonaldization" for the way a whole society comes to resemble the principles of a fast-food restaurant: efficiency, calculability, predictability and control. Since 1986, The Economist has published the Big Mac Index, which compares currencies using the price of a Big Mac in each country. The name of a burger shop became a sociological term and an economic indicator. This is what "people borrowing it without noticing" looks like in real life.
+- Transcendent: this surprised me most. In his 1993 book The McDonaldization of Society, sociologist George Ritzer used "McDonaldization" for the way a whole society comes to resemble the principles of a fast-food restaurant: efficiency, calculability, predictability and control. Since 1986, The Economist has published the Big Mac Index, which compares currencies using the price of a Big Mac in each country. The name of a burger shop became a sociological term and an economic indicator. Whether the brothers would have been proud or annoyed, I honestly can't say. This is what "people borrowing it without noticing" looks like in real life.
 
 ### The Wright brothers: Innovator was not the top
 
@@ -127,7 +127,7 @@ But one thing did not fit at McDonald's. Its innovation, the Speedee Service Sys
 
 The Wright brothers are an even clearer case. In an earlier post (in Korean), I covered the Wright brothers' airplane as it came up in Eliezer Yudkowsky's argument about AI takeoff speeds. This time, let's look at where the brothers' company stopped.
 
-The Wright brothers achieved an enormous innovation, the airplane, at the very start. The trouble came after. The brothers poured a great deal of time into patent lawsuits against Glenn Curtiss and others, and their company stayed small, building a limited number of planes and running a flying school. In 1915, Orville Wright sold the company to New York financiers. There was innovation, but it never turned into a system or a business. The long patent fight finally ended in 1929, when the two companies merged into Curtiss-Wright.
+The Wright brothers achieved an enormous innovation, the airplane, at the very start. The trouble came after. The first people ever to fly spent the next few years busier in court than in the air. They poured a great deal of time into patent lawsuits against Glenn Curtiss and others, and their company stayed small, building a limited number of planes and running a flying school. In 1915, Orville Wright sold the company to New York financiers. There was innovation, but it never turned into a system or a business. The long patent fight finally ended in 1929, when the two companies merged into Curtiss-Wright.
 
 Innovation does not only happen at the top. So I took the Innovator out of the layers and made it a title that can be attached to any layer. The Wright brothers could be called "Maker · Innovator," and the McDonald brothers "Architect · Innovator."
 
@@ -135,7 +135,7 @@ Innovation does not only happen at the top. So I took the Innovator out of the l
 
 - Maker: in 1886, pharmacist John Pemberton sold the first Coca-Cola at a pharmacy in Atlanta.
 - Builder: between 1888 and 1891, Pemberton's business passed to Asa Candler, and it was Candler who turned the drink into a business.
-- Ecosystem Builder: in 1899, two businessmen bought the rights to bottle and sell Coca-Cola for just one dollar. That grew into the bottling system, in which local bottlers built their own plants and spread Coca-Cola.
+- Ecosystem Builder: in 1899, two businessmen bought the rights to bottle and sell Coca-Cola for just one dollar. That grew into the bottling system, in which local bottlers built their own plants and spread Coca-Cola. Possibly the best dollar anyone has ever spent.
 - Icon: in 1915, a competition for "a bottle you could recognize by feel in the dark" produced the contour bottle, which became one of the most famous shapes in the world.
 
 It mirrors McDonald's. In both, the person who first made it and the person who grew it were different. At McDonald's, the brothers built up to the Architect layer, and in 1961 the company passed to Kroc's side for 2.7 million dollars. Coca-Cola was made by Pemberton and grown by Candler and the bottlers.
@@ -180,9 +180,11 @@ As in my earlier post on the global workspace (in Korean), let me draw a line on
 - Where it holds: the histories of McDonald's and Coca-Cola fit these six layers quite well. As a shared language for where you stand, and as a prompt for what to build next, it's useful.
 - Where it crosses the line: saying "every business climbs from the bottom layer in order" goes too far. What this framework says is not an order but that these layers exist. You can go from Maker straight to Icon, and like Kroc, you can start on an upper layer. And three case studies don't make a law.
 
+Also, for the record, the author is not yet an Icon, so I can't promise any of this is right.
+
 ## Where I stand
 
-Right now, I'm an Architect. I have built one automation that runs every day without me touching it, so I think I clear the bar. I've never handed that system to anyone else, so I'm not a Builder. The question I started with, "could I run this as a system?", turns out to be the question of this very layer.
+Right now, I'm an Architect. The system I designed does have a staff, though. It's me. I have built one automation that runs every day without me touching it, so I think I clear the bar. I've never handed that system to anyone else, so I'm not a Builder. The question I started with, "could I run this as a system?", turns out to be the question of this very layer.
 
 Placement matches are over. Which layer are you standing on? Rate yourself against the entry criteria in the table, and if a criterion seems off, tell me that too. That pushback is how the criteria get better.
 
