@@ -1,5 +1,5 @@
 ---
-title: "The Maker Pyramid: Six Layers from Making Things to Becoming a Word"
+title: "The Maker Stack: Six Layers from Making Things to Becoming a Word"
 date: 2026-12-09 18:55:00 +0900
 categories: [Making, Growth Stages]
 tags: [growth stages, mcdonalds, coca-cola, wright brothers, brand, english]
@@ -188,7 +188,7 @@ Placement matches are over. Which layer are you standing on? Rate yourself again
 
 ## Giving it a name
 
-So, all of it, every layer someone who makes things can stand on, from Maker to Legacy: from today, I'm calling it the Maker Pyramid.
+So, all of it, every layer someone who makes things can stand on, from Maker to Legacy: from today, I'm calling it the Maker Stack. Not a ladder you climb in order, but layers stacked on top of each other.
 
 ## About this post
 
