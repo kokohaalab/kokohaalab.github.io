@@ -67,8 +67,8 @@ In the visible, real world, the Innovator is close to the peak. But if you imagi
 
 If the Innovator creates new rules, the Transcendent goes beyond rules altogether.
 
-- Breaking genres: it is not boxed in by a genre. It overwhelms sight, sound and feeling at the same time.
-- Merging media: the work no longer stays on paper (books), on screens (video) or in sound (music). It becomes a living experience itself: VR and AR, a metaverse, or a real-time exchange with an AI.
+- Breaking genres: it stops fitting inside any one genre.
+- Crossing media: it no longer lives in one format, a book, a video or a song. It shows up everywhere at once.
 - Example: Picasso was an innovator in painting, but by offering cubism as a new way of seeing, he changed how we look at the world itself.
 
 ### The Source: the one who inspires
@@ -77,7 +77,7 @@ If the Innovator shouts "look, this is new!", The Source changes its surrounding
 
 - A self-sustaining ecosystem: even when you make nothing yourself, people create new things inside your world. Fans make derivative works among themselves and inspire each other.
 - Cultural genes (memes): the brand spreads like a gene. People borrow its style in conversation without noticing.
-- Example: Disney went beyond being an animation studio and became a source of childlike wonder and imagination for people around the world.
+- Example: Disney is no longer just an animation studio. For a lot of people, it is where their idea of childhood wonder comes from.
 
 ### Legacy: what remains forever
 
