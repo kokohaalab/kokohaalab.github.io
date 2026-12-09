@@ -1,5 +1,5 @@
 ---
-title: "If Making Things Had Layers: The Maker Pyramid, from Maker to Transcendent"
+title: "The Maker Pyramid: Six Layers from Making Things to Becoming a Word"
 date: 2026-12-09 18:55:00 +0900
 categories: [Making, Growth Stages]
 tags: [growth stages, mcdonalds, coca-cola, wright brothers, brand, english]
@@ -11,16 +11,16 @@ description: 'Following the question "what comes next?", I sketched six layers o
 
 If making things were a game, most of us would still be playing our placement matches.
 
-In a game, your score moves after every match, and at the end of the season your rank shows up on the screen. Real life has no such screen. You write, you post videos, you open a shop, you fix something at work, and nothing tells you which layer you are standing on or what lies above it. So we size each other up by the one number we can see: followers, subscribers, revenue. That number tells you how much something was seen. It does not tell you what was made.
+In a game, your score moves after every match, and at the end of the season your rank is right there on the screen. Real life doesn't have that screen. You write, you post videos, you open a shop, you fix something at work, and nothing tells you which layer you're on or what lies above it. So we size each other up by the one number we can see: followers, subscribers, revenue. That number tells you how much something was seen. It doesn't tell you what was made.
 
-This post is an attempt to draw a map on that blank screen. The measure is not a number but what you have made. Most existing growth models stop at the layer where you grow a business. This map goes further, up to the layers where a brand becomes a symbol and, in the end, an everyday word.
+This post is my attempt to draw a map on that blank screen. The measure isn't a number. It's what you've made. Most existing growth models stop at the layer where you grow a business. This map goes further, up to the layers where a brand becomes a symbol and, in the end, an everyday word.
 
-> Unlike my earlier posts, which explain other people's papers and debates, this one puts forward a framework I put together myself. What it is and where it breaks are written down in "About this post" at the end.
+> Unlike my earlier posts, which explain other people's papers and debates, this one puts forward a framework I put together myself. I explain what it is, and where it breaks, in "About this post" at the end.
 {: .prompt-info }
 
 ## In one line
 
-I kept asking "what comes next?", then tested the answers against real theories and company histories. Six layers survived: Maker, Architect, Builder, Ecosystem Builder, Icon, and Transcendent. They are not steps you must climb in order. You can skip layers, and you can start on an upper one.
+I kept asking "what comes next?", then tested the answers against real theories and company histories. Six layers survived: Maker, Architect, Builder, Ecosystem Builder, Icon, and Transcendent. They aren't steps you have to climb in order. You can skip layers, and you can start on an upper one.
 
 ## It started with one question
 
@@ -28,9 +28,9 @@ While making content, I wondered:
 
 "Could I build a system that automatically finds what is working right now, analyzes it, gathers ideas, and then produces and publishes the pieces one by one?"
 
-Instead of asking "what should I make today?" and doing everything by hand, you tie collection, analysis, production and distribution into one flow, and you keep making things with far less effort. You move from the person who makes things to the person who designs how things get made. I called the first one the Maker and the second the Architect.
+Instead of asking "what should I make today?" and doing everything by hand, you tie collection, analysis, production and distribution into one flow, so you keep shipping with far less effort. You move from the person who makes things to the person who designs how things get made. I called the first one the Maker and the second the Architect.
 
-Above that sits the Builder. As the system's output piles up, it turns into assets. What you made today is still read and shared tomorrow and the day after, and it compounds. People move past "huh, that's fun" to "if it's theirs, I'll watch it." From that point you no longer have to make everything yourself. With the system and other people's hands as leverage, your job becomes deciding what gets made.
+Above that sits the Builder. As the system's output piles up, it turns into assets. What you made today is still read and shared tomorrow and the day after, and it compounds. People move past "huh, that's fun" to "if it's theirs, I'll watch it." From there, you don't have to make everything yourself. With the system and other people's hands as leverage, your job becomes deciding what gets made.
 
 ## Three layers above the brand
 
@@ -46,10 +46,10 @@ If the Builder is someone who has built a fine castle, the Ecosystem Builder is 
 
 ### Icon (or Legend): becoming irreplaceable
 
-Now the brand is not merely good. It becomes a symbol. Think of the red logo and the bottle shape that come to mind when someone says "Coke."
+Now the brand isn't just good. It becomes a symbol. Think of the red logo and the bottle shape that come to mind when someone says "Coke."
 
 - Uniqueness: describe something similar and thousands of options come to mind. Say the name, and only one does.
-- Influence: people start copying the style. You hear things like "let's go with that vibe today."
+- Influence: people start copying the style. You hear people say they're going for "that look" today.
 - Timelessness: it becomes a classic that is not forgotten as time passes.
 
 ### Innovator: setting a new standard
@@ -57,7 +57,7 @@ Now the brand is not merely good. It becomes a symbol. Think of the red logo and
 The last of the three is the layer that creates an entirely new genre or grammar.
 
 - A shift in the standard: we go from "this is how it's done" to "this is how we enjoy it now," because of the method and style you introduced.
-- Endless expansion: you are no longer someone who makes things. You are someone who made the rules by which things are born.
+- Endless expansion: you're no longer someone who makes things. You're someone who wrote the rules that things are made by.
 
 ## Is there anything above the Innovator?
 
@@ -81,12 +81,12 @@ If the Innovator shouts "look, this is new!", The Source changes its surrounding
 
 ### Legacy: what remains forever
 
-In the end, where every innovation and brand finally arrives is beating time.
+In the end, every innovation and every brand is really trying to outlast time.
 
 - Immortality: after the maker is gone, people still laugh, are moved, and cry at the work.
 - A symbol of its era: it becomes the scene or the character people picture when they say "that's what it felt like back then."
 
-Each time I asked, the picture grew one layer taller. And while I was imagining the layers one by one, a certain shape kept overlapping in my head: a small shop becomes a way of making things, that way becomes thousands of stores, the sign becomes a symbol, and in the end the name becomes a word. It was fun. It also made me suspicious.
+Each time I asked, the picture grew one layer taller. And while I was imagining the layers one by one, a certain shape kept overlapping in my head: a small shop becomes a way of making things, that way becomes thousands of stores, the sign becomes a symbol, and in the end the name becomes a word. It was fun. It also made me suspicious of the whole thing.
 
 ## "Is there actually a theory behind this?"
 
@@ -101,7 +101,7 @@ I looked, and found no theory that presents these six layers as they are. But ea
 | Innovator | Schumpeter's creative destruction; Christensen's disruptive innovation |
 | Transcendent | Richard Dawkins's meme |
 
-The ingredients are real. But nobody has ever tested these ingredients woven into six layers. It is a new weave of existing theories, so strictly speaking it is still a hypothesis, not a theory.
+The ingredients are real. But nobody has ever tested them woven together into six layers. It's a new weave of existing ideas, so strictly speaking it's a hypothesis, not a theory.
 
 Looking again, a few things bothered me.
 
@@ -161,7 +161,7 @@ The bottom two rows are the point. The models I looked at mostly end at growing 
 
 ## The six layers on one page
 
-Here is the result after revising with the cases. The entry criteria are still a draft, and I plan to revise them as pushback comes in.
+Here's everything on one page, revised after the case studies. The entry criteria are a first draft, and I expect to change them as pushback comes in.
 
 | Layer | What gets made | Entry criterion (draft) |
 |---|---|---|
@@ -177,18 +177,18 @@ Here is the result after revising with the cases. The entry criteria are still a
 
 As in my earlier post on the global workspace (in Korean), let me draw a line on how far the analogy holds.
 
-- Where it holds: the histories of McDonald's and Coca-Cola fit these six layers quite well. As a language for saying where you stand, and as a tool for thinking about what to make next, it is useful.
-- Where it crosses the line: saying "every business climbs from the bottom layer in order" goes too far. What this framework says is not an order but that these layers exist. You can go from Maker straight to Icon, and like Kroc, you can start on an upper layer. And you cannot build a law on three cases.
+- Where it holds: the histories of McDonald's and Coca-Cola fit these six layers quite well. As a shared language for where you stand, and as a prompt for what to build next, it's useful.
+- Where it crosses the line: saying "every business climbs from the bottom layer in order" goes too far. What this framework says is not an order but that these layers exist. You can go from Maker straight to Icon, and like Kroc, you can start on an upper layer. And three case studies don't make a law.
 
 ## Where I stand
 
-Right now I am an Architect. I have built one automation that runs every day without me touching it, so I think I have passed the entry criterion. I have never handed that system to anyone else, so I am not a Builder. The question I started with, "could I run this as a system?", turns out to be the question of this very layer.
+Right now, I'm an Architect. I have built one automation that runs every day without me touching it, so I think I clear the bar. I've never handed that system to anyone else, so I'm not a Builder. The question I started with, "could I run this as a system?", turns out to be the question of this very layer.
 
-Placement matches are over. Which layer are you standing on? Rate yourself against the entry criteria in the table, and if a criterion seems off, tell me that too. That pushback is how the criteria will get better.
+Placement matches are over. Which layer are you standing on? Rate yourself against the entry criteria in the table, and if a criterion seems off, tell me that too. That pushback is how the criteria get better.
 
 ## Giving it a name
 
-From Maker to Legacy, all the layers a person who makes things can stand on: from today, I am going to call them, together, the Maker Pyramid.
+So, all of it, every layer someone who makes things can stand on, from Maker to Legacy: from today, I'm calling it the Maker Pyramid.
 
 ## About this post
 
