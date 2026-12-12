@@ -111,4 +111,4 @@ LLM이 배우는 것은 "사람들이 보통 이렇게 말하더라"입니다. �
 - [Richard Sutton – Father of RL thinks LLMs are a dead end](https://www.dwarkesh.com/p/richard-sutton) (드와르케시 팟캐스트, 2025년 9월)
 - [Animals vs Ghosts](https://karpathy.bearblog.dev/animals-vs-ghosts/) (카파시 블로그, 2025년 10월 1일)
 - [Andrej Karpathy — AGI is still a decade away](https://www.dwarkesh.com/p/andrej-karpathy) (드와르케시 팟캐스트, 2025년 10월 17일)
-- [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html) (서튼, 2019년)
+- [The Bitter Lesson](https://www.incompleteideas.net/IncIdeas/BitterLesson.html) (서튼, 2019년)
