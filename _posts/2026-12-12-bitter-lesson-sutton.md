@@ -6,7 +6,7 @@ tags: [쓴교훈, 서튼, 강화학습, 스케일링, 계산량]
 description: 강화학습의 아버지 리처드 서튼이 2019년에 쓴 짧은 글 「The Bitter Lesson」을 무빙워크와 바둑 학원 비유로 쉽게 풀고, 반론과 아직 모르는 점까지 정리했습니다.
 ---
 
-> 이 글은 리처드 서튼의 [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)(2019년 3월)을 읽고 제 말로 정리한 해설입니다. 번역 전문이 아니니 원문도 꼭 읽어 보시기 바랍니다. 한 쪽 남짓으로 아주 짧습니다.
+> 이 글은 리처드 서튼의 [The Bitter Lesson](https://www.incompleteideas.net/IncIdeas/BitterLesson.html)(2019년 3월)을 읽고 제 말로 정리한 해설입니다. 번역 전문이 아니니 원문도 꼭 읽어 보시기 바랍니다. 한 쪽 남짓으로 아주 짧습니다.
 {: .prompt-info }
 
 ## 한 줄 요약
@@ -92,6 +92,6 @@ AI 연구 70년을 돌아보면, 사람이 아는 요령을 기계에 정성껏 
 
 ## 원문과 참고 자료
 
-- [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html) (리처드 서튼, 2019년 3월 13일)
+- [The Bitter Lesson](https://www.incompleteideas.net/IncIdeas/BitterLesson.html) (리처드 서튼, 2019년 3월 13일)
 - [A Better Lesson](https://rodneybrooks.com/a-better-lesson/) (로드니 브룩스, 2019년 3월 19일)
 - [2024 ACM A.M. Turing Award](https://awards.acm.org/about/2024-turing) (바토·서튼 수상 발표, 2025년 3월)
