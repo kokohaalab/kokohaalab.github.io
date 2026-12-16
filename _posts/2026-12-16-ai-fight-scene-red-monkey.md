@@ -20,7 +20,13 @@ AI에게 글로 장면을 설명하면 몇 초짜리 영상을 만들어 줍니�
 
 ## 예시 장면: 성당 안의 싸움
 
-글은 자기가 만든 짧은 영상 하나를 풀어 설명하며 시작합니다. 영상은 원문에서 볼 수 있고, 여기서는 줄거리만 옮깁니다.
+글은 자기가 만든 짧은 영상 하나를 풀어 설명하며 시작합니다. 글쓴이가 자기 빌리빌리(중국 동영상 사이트) 채널 '未定义视觉'에 직접 올린 바로 그 영상이 아래에 있습니다. 45초짜리이니 먼저 한 번 보고 읽으면 뒤의 설명이 훨씬 잘 들어옵니다. 채널은 Vibe Shot Club의 글쓴이 소개란에 연결돼 있습니다.
+
+<div style="position:relative;width:100%;padding-top:56.25%;margin-bottom:1rem;">
+<iframe src="https://player.bilibili.com/player.html?bvid=BV1arxW6XExh&autoplay=0&high_quality=1" title="붉은 원숭이 예시 영상: 성당 안의 싸움" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe>
+</div>
+
+영상이 보이지 않으면 [빌리빌리에서 직접 보기](https://www.bilibili.com/video/BV1arxW6XExh/)를 누르면 됩니다. 줄거리는 이렇습니다.
 
 - 성당 안에서 검은 반쯤 기계인 검객이 땅 위의 악마들과 싸웁니다.
 - 높은 곳에는 하얗고 금빛 나는 천사가 떠 있습니다.
