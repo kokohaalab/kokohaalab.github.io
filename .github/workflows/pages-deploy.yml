@@ -91,13 +91,19 @@ jobs:
           SITE="https://kokohaalab.github.io"
           KEYFILE=$(ls | grep -E '^[0-9a-f]{32}\.txt$' | head -1)
           KEY="${KEYFILE%.txt}"
-          URLS=("$SITE/")
+          URLS=("$SITE/")  # 홈은 늘 포함
           if [ -n "$BEFORE" ] && ! [[ "$BEFORE" =~ ^0+$ ]] && git cat-file -e "$BEFORE" 2>/dev/null; then
             while read -r f; do
               [ -f "$f" ] || continue
               slug=$(basename "$f" .md | sed -E 's/^[0-9]{4}-[0-9]{2}-[0-9]{2}-//')
               URLS+=("$SITE/posts/$slug/")
             done < <(git diff --name-only "$BEFORE" "$AFTER" -- '_posts/*.md')
+          fi
+          if [ ${#URLS[@]} -eq 1 ]; then
+            # 바뀐 글이 없으면(수동 실행 등) 가장 최근 글 하나를 보낸다.
+            f=$(ls _posts/*.md | sort | tail -1)
+            slug=$(basename "$f" .md | sed -E 's/^[0-9]{4}-[0-9]{2}-[0-9]{2}-//')
+            URLS+=("$SITE/posts/$slug/")
           fi
           printf '%s\n' "${URLS[@]}"
           sleep 60
