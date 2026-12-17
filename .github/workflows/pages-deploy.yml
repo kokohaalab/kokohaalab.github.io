@@ -71,3 +71,38 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  indexnow:
+    # 배포가 끝나면 새로 올리거나 고친 글 주소를 네이버(IndexNow)에 알린다.
+    runs-on: ubuntu-latest
+    needs: deploy
+    continue-on-error: true
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Notify IndexNow (Naver)
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          SITE="https://kokohaalab.github.io"
+          KEYFILE=$(ls | grep -E '^[0-9a-f]{32}\.txt$' | head -1)
+          KEY="${KEYFILE%.txt}"
+          URLS=("$SITE/")
+          if [ -n "$BEFORE" ] && ! [[ "$BEFORE" =~ ^0+$ ]] && git cat-file -e "$BEFORE" 2>/dev/null; then
+            while read -r f; do
+              [ -f "$f" ] || continue
+              slug=$(basename "$f" .md | sed -E 's/^[0-9]{4}-[0-9]{2}-[0-9]{2}-//')
+              URLS+=("$SITE/posts/$slug/")
+            done < <(git diff --name-only "$BEFORE" "$AFTER" -- '_posts/*.md')
+          fi
+          printf '%s\n' "${URLS[@]}"
+          sleep 60
+          BODY=$(printf '%s\n' "${URLS[@]}" | jq -R . | jq -s --arg key "$KEY" \
+            '{host:"kokohaalab.github.io", key:$key, keyLocation:("https://kokohaalab.github.io/"+$key+".txt"), urlList:.}')
+          curl -sS -o /tmp/resp -w '%{http_code}\n' -X POST "https://searchadvisor.naver.com/indexnow" \
+            -H 'Content-Type: application/json; charset=utf-8' -d "$BODY"
+          cat /tmp/resp; echo
